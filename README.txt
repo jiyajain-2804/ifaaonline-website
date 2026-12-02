@@ -27,3 +27,6 @@ Important notes:
 6. The existing PDF does not provide details for the four online learning programmes or six short painting courses;
    those are not invented here.
 7. Replace the current repository files with these files. Keep the images folder and preserve the exact relative paths.
+
+VISUAL UPDATE
+The website uses the approved artwork assets: still-life-hero.webp, figure-drawing.jpg, portrait.jpg, abstract.jpg, colour-theory.jpg and landscape.jpg. Rejected banner and cropped text-image assets have been removed. Keep the images folder alongside all HTML files.
