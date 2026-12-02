@@ -30,3 +30,11 @@ Important notes:
 
 VISUAL UPDATE
 The website uses the approved artwork assets: still-life-hero.webp, figure-drawing.jpg, portrait.jpg, abstract.jpg, colour-theory.jpg and landscape.jpg. Rejected banner and cropped text-image assets have been removed. Keep the images folder alongside all HTML files.
+
+
+Online programme pages added:
+- flexible-learning.html
+- ifaa-certificate.html
+- ifaa-diploma.html
+- ifaa-advance-diploma.html
+The four programme photographs are stored in images/ and were extracted from the supplied online programs PDF. Programme text and curriculum are based on that PDF.
