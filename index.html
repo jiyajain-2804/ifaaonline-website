@@ -3,85 +3,72 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>IFAAOnline | Online Art Courses</title>
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <title>IFAAOnline | Learn, Create, Grow in Art</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header>
-        <nav class="navbar">
-            <!-- If the owner gives you the logo file, replace the text link below with:
-                 <a href="index.html"><img class="logo" src="images/logo.png" alt="IFAAOnline logo"></a> -->
-            <a class="brand" href="index.html">IFAAOnline</a>
-            <button type="button" id="menu-button">Menu</button>
-            <ul id="menu">
+    <header class="site-header">
+        <nav class="navbar page-width">
+            <a class="logo-link" href="index.html"><img src="images/ifaaonline-logo.webp" alt="IFAAOnline original logo"></a>
+            <button class="menu-button" id="menu-button" type="button">Menu</button>
+            <ul class="nav-list" id="menu">
                 <li><a class="current" href="index.html">Home</a></li>
                 <li><a href="about.html">About</a></li>
                 <li><a href="courses.html">Courses</a></li>
+                <li><a href="ai-art-tutor.html">AI Art Tutor</a></li>
                 <li><a href="gallery.html">Gallery</a></li>
-                <li><a href="contact.html">Admissions</a></li>
-                <li><a class="button dark" href="contact.html">Enquire now</a></li>
+                <li><a href="founders.html">Founders</a></li>
+                <li><a href="admissions.html">Admissions</a></li>
+                <li><a class="nav-cta" href="contact.html">Enquire Now <span>→</span></a></li>
             </ul>
         </nav>
     </header>
     <main>
-        <section class="hero hero-home">
-            <div class="blob"></div>
-            <span class="splash a"></span><span class="splash b"></span><span class="splash c"></span>
-            <div class="hero-text">
-                <h1>Learn to <span id="rotating-word">paint</span> from anywhere</h1>
-                <p>Structured online art courses from IFAAOnline, an online art education platform in Indore.</p>
-                <a class="button" href="contact.html">Enquire now</a> <a class="button gold" href="courses.html">See courses</a>
+        <section class="home-hero page-width">
+            <div class="hero-copy">
+                <p class="eyebrow">INTERNATIONAL FINE ARTS ACADEMY</p>
+                <h1>Learn, create,<br>grow in <em>art.</em></h1>
+                <p class="hero-intro">Explore fine arts through structured online learning, thoughtful guidance and the joy of making art.</p>
+                <a class="button button-berry" href="courses.html">Explore Courses <span>→</span></a>
             </div>
-            <div class="canvas paint-1 big"><div class="stroke k1"></div><div class="stroke k2"></div><div class="stroke k3"></div><div class="stroke k4"></div><div class="stroke k5"></div><div class="stroke k6"></div><div class="stroke k7"></div><div class="stroke k8"></div><div class="stroke k9"></div><div class="stroke k10"></div><span class="brush">🖌️</span></div>
-        </section>
-
-        <section class="page band-cream">
-            <h2>Why learn with IFAAOnline</h2>
-            <div class="card-grid">
-                <article class="card pink-top"><h3>Learn from anywhere</h3><p>Study fine arts online, wherever you live.</p></article>
-                <article class="card blue-top"><h3>Structured courses</h3><p>Colour theory, drawing, oil painting and more, step by step.</p></article>
-                <article class="card gold-top"><h3>For every artist</h3><p>Beginners, hobby artists and aspiring professionals are all welcome.</p></article>
+            <div class="hero-art-wrap">
+                <img class="hero-art" src="images/course-hero.jpg" alt="Painterly still life artwork with vessels, leaves and colour">
+                <span class="paint-mark paint-mark-gold"></span>
+                <span class="paint-mark paint-mark-berry"></span>
             </div>
         </section>
-
-        <section class="page">
-            <h2>Featured courses</h2>
-            <p>Hover over or tap a course to watch it being painted.</p>
-            <div class="card-grid">
-            <article class="card paintable">
-                <div class="canvas paint-1"><div class="stroke k1"></div><div class="stroke k2"></div><div class="stroke k3"></div><div class="stroke k4"></div><div class="stroke k5"></div><div class="stroke k6"></div><div class="stroke k7"></div><div class="stroke k8"></div><div class="stroke k9"></div><div class="stroke k10"></div><span class="brush">🖌️</span></div>
-                <h3>Colour Theory and Design</h3>
-                <p>Learn how colours mix, match and work together in your own designs.</p>
-                <a class="button" href="courses.html">View course</a>
-            </article>
-            <article class="card paintable">
-                <div class="canvas paint-4"><div class="stroke k1"></div><div class="stroke k2"></div><div class="stroke k3"></div><div class="stroke k4"></div><div class="stroke k5"></div><div class="stroke k6"></div><div class="stroke k7"></div><div class="stroke k8"></div><span class="brush">🖌️</span></div>
-                <h3>Landscape Painting in Oil</h3>
-                <p>Paint skies, hills and trees in oil colours.</p>
-                <a class="button" href="courses.html">View course</a>
-            </article>
-            <article class="card paintable">
-                <div class="canvas paint-5"><div class="stroke k1"></div><div class="stroke k2"></div><div class="stroke k3"></div><div class="stroke k4"></div><div class="stroke k5"></div><div class="stroke k6"></div><div class="stroke k7"></div><div class="stroke k8"></div><span class="brush">🖌️</span></div>
-                <h3>Portrait Painting in Oil</h3>
-                <p>Paint faces with form, tone and expression.</p>
-                <a class="button" href="courses.html">View course</a>
-            </article>
+        <section class="intro-strip">
+            <div class="page-width intro-strip-inner">
+                <p class="eyebrow">A SPACE TO MAKE AND LEARN</p>
+                <h2>Art education with room for <em>your imagination.</em></h2>
+                <p>From foundational drawing and colour to painting and creative interpretation, find a learning path that supports your artistic journey.</p>
             </div>
         </section>
-
-        <section class="cta-band">
-            <h2>Ready to pick up the brush?</h2>
-            <a class="button gold" href="contact.html">Enquire now</a>
+        <section class="section page-width course-preview">
+            <div class="section-heading">
+                <p class="eyebrow">COURSES</p>
+                <h2>Choose your <em>medium</em></h2>
+                <p>Explore six areas of practice, each with its own language, materials and possibilities.</p>
+            </div>
+            <div class="course-grid">
+                <a class="course-card" href="courses.html#colour-theory"><img src="images/colour-theory.jpg" alt="Colour theory illustration"><span class="course-category">FOUNDATION</span><h3>Colour Theory and Design</h3><p>Explore colour relationships, contrast and harmony.</p></a>
+                <a class="course-card" href="courses.html#still-life"><img src="images/still-life.jpg" alt="Still life drawing illustration"><span class="course-category">CHARCOAL AND PASTEL</span><h3>Still Life Drawing</h3><p>Study form, light, shadow and everyday objects.</p></a>
+                <a class="course-card" href="courses.html#figure-drawing"><img src="images/figure-drawing.jpg" alt="Figure drawing illustration"><span class="course-category">CHARCOAL, PEN AND INK</span><h3>Figure Drawing</h3><p>Understand gesture, proportion and the human figure.</p></a>
+                <a class="course-card" href="courses.html#landscape"><img src="images/landscape-painting.jpg" alt="Landscape painting illustration"><span class="course-category">OIL</span><h3>Landscape Painting</h3><p>Explore atmosphere, depth and colour in landscapes.</p></a>
+                <a class="course-card" href="courses.html#portrait"><img src="images/portrait-painting.jpg" alt="Portrait painting illustration"><span class="course-category">OIL</span><h3>Portrait Painting</h3><p>Explore portraiture, form and expression.</p></a>
+                <a class="course-card" href="courses.html#abstract"><img src="images/abstract-art.jpg" alt="Abstract art illustration"><span class="course-category">CREATIVE</span><h3>Abstract and Interpretation</h3><p>Express ideas through shape, colour and movement.</p></a>
+            </div>
+            <div class="center-link"><a class="text-link" href="courses.html">View all courses <span>→</span></a></div>
+        </section>
+        <section class="brush-banner berry-banner">
+            <div class="page-width banner-content"><p class="eyebrow">YOUR CREATIVE JOURNEY STARTS HERE</p><h2>A creative online space<br>for art learners.</h2><a class="button button-light" href="admissions.html">Explore Admissions <span>→</span></a></div>
+        </section>
+        <section class="section page-width feature-row">
+            <div><p class="eyebrow">LEARN WITH GUIDANCE</p><h2>Meet the <em>AI Art Tutor</em></h2><p>Discover an additional source of support for questions, ideas and reflection during your studio practice.</p><a class="text-link" href="ai-art-tutor.html">Explore AI Art Tutor →</a></div>
+            <div class="feature-art"><img src="images/portrait-painting.jpg" alt="Stylised portrait illustration"></div>
         </section>
     </main>
-    <footer>
-        <p class="footer-title">IFAAOnline</p>
-        <p>International Fine Arts Academy, Indore, Madhya Pradesh</p>
-        <p>Email: [TO REPLACE] | Phone: [TO REPLACE]</p>
-        <p><a href="https://www.instagram.com/ifaaonline/">Instagram</a> | <a href="https://www.facebook.com/ifaaonlineofficial">Facebook</a></p>
-        <p>A student website project, made with the owner's permission.</p>
-    </footer>
+    <footer class="site-footer"><div class="page-width footer-inner"><img src="images/ifaaonline-logo.webp" alt="IFAAOnline logo"><p>Online fine arts education · Indore, Madhya Pradesh</p><div class="footer-links"><a href="about.html">About</a><a href="courses.html">Courses</a><a href="founders.html">Founders</a><a href="contact.html">Contact</a></div><p class="copyright">© IFAAOnline. Website development student project.</p></div></footer>
     <script src="script.js"></script>
 </body>
 </html>

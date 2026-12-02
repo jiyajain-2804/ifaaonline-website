@@ -4,99 +4,27 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Courses | IFAAOnline</title>
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header>
-        <nav class="navbar">
-            <!-- If the owner gives you the logo file, replace the text link below with:
-                 <a href="index.html"><img class="logo" src="images/logo.png" alt="IFAAOnline logo"></a> -->
-            <a class="brand" href="index.html">IFAAOnline</a>
-            <button type="button" id="menu-button">Menu</button>
-            <ul id="menu">
-                <li><a href="index.html">Home</a></li>
-                <li><a href="about.html">About</a></li>
-                <li><a class="current" href="courses.html">Courses</a></li>
-                <li><a href="gallery.html">Gallery</a></li>
-                <li><a href="contact.html">Admissions</a></li>
-                <li><a class="button dark" href="contact.html">Enquire now</a></li>
-            </ul>
-        </nav>
-    </header>
+    <header class="site-header"><nav class="navbar page-width"><a class="logo-link" href="index.html"><img src="images/ifaaonline-logo.webp" alt="IFAAOnline original logo"></a><button class="menu-button" id="menu-button" type="button">Menu</button><ul class="nav-list" id="menu"><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a class="current" href="courses.html">Courses</a></li><li><a href="ai-art-tutor.html">AI Art Tutor</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="founders.html">Founders</a></li><li><a href="admissions.html">Admissions</a></li><li><a class="nav-cta" href="contact.html">Enquire Now →</a></li></ul></nav></header>
     <main>
-        <section class="hero hero-courses">
-            <div class="blob"></div>
-            <span class="splash a"></span><span class="splash b"></span><span class="splash c"></span>
-            <div class="hero-text">
-                <h1>Our courses</h1>
-                <p>Six online courses in drawing, colour and painting. Hover over or tap a picture to watch it being painted.</p>
-                
-            </div>
-            <div class="canvas paint-6 big"><div class="stroke k1"></div><div class="stroke k2"></div><div class="stroke k3"></div><div class="stroke k4"></div><div class="stroke k5"></div><div class="stroke k6"></div><div class="stroke k7"></div><div class="stroke k8"></div><span class="brush">🖌️</span></div>
+        <section class="page-title page-width"><p class="eyebrow">EXPLORE OUR COURSES</p><h1>Choose your <em>medium.</em></h1><p>Explore different approaches to drawing, painting, colour and creative interpretation.</p></section>
+        <section class="section page-width course-grid course-grid-large">
+            <button class="course-card course-select" type="button" data-course="colour"><img src="images/colour-theory.jpg" alt="Colour theory illustration"><span class="course-category">FOUNDATION</span><h2>Colour Theory and Design</h2><p>How colours mix, contrast and harmonise.</p><span class="open-course">Explore course +</span></button>
+            <button class="course-card course-select" type="button" data-course="still"><img src="images/still-life.jpg" alt="Still life illustration"><span class="course-category">CHARCOAL AND PASTEL</span><h2>Still Life Drawing</h2><p>Learn form, light and shadow from everyday objects.</p><span class="open-course">Explore course +</span></button>
+            <button class="course-card course-select" type="button" data-course="figure"><img src="images/figure-drawing.jpg" alt="Figure drawing illustration"><span class="course-category">CHARCOAL, PEN AND INK</span><h2>Figure Drawing</h2><p>Study the human figure and expressive gesture.</p><span class="open-course">Explore course +</span></button>
+            <button class="course-card course-select" type="button" data-course="landscape"><img src="images/landscape-painting.jpg" alt="Landscape painting illustration"><span class="course-category">OIL</span><h2>Landscape Painting</h2><p>Paint skies, hills and light in oil.</p><span class="open-course">Explore course +</span></button>
+            <button class="course-card course-select" type="button" data-course="portrait"><img src="images/portrait-painting.jpg" alt="Portrait painting illustration"><span class="course-category">OIL</span><h2>Portrait Painting</h2><p>Explore portraiture, form and expression.</p><span class="open-course">Explore course +</span></button>
+            <button class="course-card course-select" type="button" data-course="abstract"><img src="images/abstract-art.jpg" alt="Abstract illustration"><span class="course-category">CREATIVE</span><h2>Abstract and Interpretation</h2><p>Move beyond realism through shape and colour.</p><span class="open-course">Explore course +</span></button>
         </section>
-        <section class="page course-block paintable">
-            <div class="canvas paint-1"><div class="stroke k1"></div><div class="stroke k2"></div><div class="stroke k3"></div><div class="stroke k4"></div><div class="stroke k5"></div><div class="stroke k6"></div><div class="stroke k7"></div><div class="stroke k8"></div><div class="stroke k9"></div><div class="stroke k10"></div><span class="brush">🖌️</span></div>
-            <div>
-                <h2>Colour Theory and Design</h2>
-                <p>Learn how colours mix, match and work together in your own designs.</p>
-                <p class="facts">Duration: [TO REPLACE] | Level: [TO REPLACE] | Fee: [TO REPLACE]</p>
-                <a class="button" href="contact.html">Enquire about this course</a>
-            </div>
+        <section class="course-detail page-width" id="course-detail" aria-live="polite">
+            <div class="detail-art"><img id="detail-image" src="images/colour-theory.jpg" alt="Selected course artwork"></div>
+            <div class="detail-copy"><p class="eyebrow" id="detail-category">FOUNDATION COURSE</p><h2 id="detail-title">Colour Theory and Design</h2><p id="detail-description">Understand how colours work, how they interact, and how to use them with confidence in your own artistic designs.</p><div class="detail-facts"><span>Online learning</span><span>Course details on enquiry</span></div><a class="button button-berry" href="contact.html">Enquire about this course →</a><button class="close-detail" id="close-detail" type="button">Close course details</button></div>
         </section>
-        <section class="page course-block paintable">
-            <div class="canvas paint-2"><div class="stroke k1"></div><div class="stroke k2"></div><div class="stroke k3"></div><div class="stroke k4"></div><div class="stroke k5"></div><div class="stroke k6"></div><div class="stroke k7"></div><div class="stroke k8"></div><span class="brush">🖌️</span></div>
-            <div>
-                <h2>Still Life Drawing in Charcoal and Pastel</h2>
-                <p>Draw everyday objects with shape, shadow and texture.</p>
-                <p class="facts">Duration: [TO REPLACE] | Level: [TO REPLACE] | Fee: [TO REPLACE]</p>
-                <a class="button" href="contact.html">Enquire about this course</a>
-            </div>
-        </section>
-        <section class="page course-block paintable">
-            <div class="canvas paint-3"><div class="stroke k1"></div><div class="stroke k2"></div><div class="stroke k3"></div><div class="stroke k4"></div><div class="stroke k5"></div><div class="stroke k6"></div><div class="stroke k7"></div><div class="stroke k8"></div><span class="brush">🖌️</span></div>
-            <div>
-                <h2>Figure Drawing in Charcoal and Pen and Ink</h2>
-                <p>Practise drawing the human figure step by step.</p>
-                <p class="facts">Duration: [TO REPLACE] | Level: [TO REPLACE] | Fee: [TO REPLACE]</p>
-                <a class="button" href="contact.html">Enquire about this course</a>
-            </div>
-        </section>
-        <section class="page course-block paintable">
-            <div class="canvas paint-4"><div class="stroke k1"></div><div class="stroke k2"></div><div class="stroke k3"></div><div class="stroke k4"></div><div class="stroke k5"></div><div class="stroke k6"></div><div class="stroke k7"></div><div class="stroke k8"></div><span class="brush">🖌️</span></div>
-            <div>
-                <h2>Landscape Painting in Oil</h2>
-                <p>Paint skies, hills and trees in oil colours.</p>
-                <p class="facts">Duration: [TO REPLACE] | Level: [TO REPLACE] | Fee: [TO REPLACE]</p>
-                <a class="button" href="contact.html">Enquire about this course</a>
-            </div>
-        </section>
-        <section class="page course-block paintable">
-            <div class="canvas paint-5"><div class="stroke k1"></div><div class="stroke k2"></div><div class="stroke k3"></div><div class="stroke k4"></div><div class="stroke k5"></div><div class="stroke k6"></div><div class="stroke k7"></div><div class="stroke k8"></div><span class="brush">🖌️</span></div>
-            <div>
-                <h2>Portrait Painting in Oil</h2>
-                <p>Paint faces with form, tone and expression.</p>
-                <p class="facts">Duration: [TO REPLACE] | Level: [TO REPLACE] | Fee: [TO REPLACE]</p>
-                <a class="button" href="contact.html">Enquire about this course</a>
-            </div>
-        </section>
-        <section class="page course-block paintable">
-            <div class="canvas paint-6"><div class="stroke k1"></div><div class="stroke k2"></div><div class="stroke k3"></div><div class="stroke k4"></div><div class="stroke k5"></div><div class="stroke k6"></div><div class="stroke k7"></div><div class="stroke k8"></div><span class="brush">🖌️</span></div>
-            <div>
-                <h2>Abstract and Interpretation</h2>
-                <p>Express ideas and feelings with colour and shape.</p>
-                <p class="facts">Duration: [TO REPLACE] | Level: [TO REPLACE] | Fee: [TO REPLACE]</p>
-                <a class="button" href="contact.html">Enquire about this course</a>
-            </div>
-        </section>
+        <section class="brush-banner mustard-banner"><div class="page-width banner-content"><p class="eyebrow">FIND YOUR NEXT STEP</p><h2>Make space for<br>your creativity.</h2><a class="button button-dark" href="admissions.html">Admissions information →</a></div></section>
     </main>
-    <footer>
-        <p class="footer-title">IFAAOnline</p>
-        <p>International Fine Arts Academy, Indore, Madhya Pradesh</p>
-        <p>Email: [TO REPLACE] | Phone: [TO REPLACE]</p>
-        <p><a href="https://www.instagram.com/ifaaonline/">Instagram</a> | <a href="https://www.facebook.com/ifaaonlineofficial">Facebook</a></p>
-        <p>A student website project, made with the owner's permission.</p>
-    </footer>
+    <footer class="site-footer"><div class="page-width footer-inner"><img src="images/ifaaonline-logo.webp" alt="IFAAOnline logo"><p>Online fine arts education · Indore, Madhya Pradesh</p><div class="footer-links"><a href="about.html">About</a><a href="founders.html">Founders</a><a href="contact.html">Contact</a></div><p class="copyright">© IFAAOnline. Website development student project.</p></div></footer>
     <script src="script.js"></script>
 </body>
 </html>

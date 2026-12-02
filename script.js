@@ -1,81 +1,45 @@
-// Paints one canvas: it shows the strokes one by one and moves the brush.
-function paintCanvas(canvas) {
-    // Do nothing if this canvas is already being painted
-    if (canvas.classList.contains("busy")) {
-        return;
-    }
-    canvas.classList.add("busy");
-
-    const strokes = canvas.querySelectorAll(".stroke");
-    const brush = canvas.querySelector(".brush");
-
-    // Clear the old painting first
-    for (let i = 0; i < strokes.length; i++) {
-        strokes[i].classList.remove("painted");
-    }
-
-    let step = 0;
-    const timer = setInterval(function () {
-        if (step < strokes.length) {
-            strokes[step].classList.add("painted");
-            strokes[step].appendChild(brush); // the brush moves to the new stroke
-            step++;
-        } else {
-            clearInterval(timer);
-            canvas.classList.remove("busy");
-        }
-    }, 450);
-}
-
-// Every painting paints itself once when the page opens (one after another)
-const allCanvases = document.querySelectorAll(".canvas");
-for (let i = 0; i < allCanvases.length; i++) {
-    setTimeout(function () {
-        paintCanvas(allCanvases[i]);
-    }, i * 300);
-}
-
-// The big painting at the top repaints itself every 8 seconds
-const bigCanvas = document.querySelector(".canvas.big");
-if (bigCanvas !== null) {
-    setInterval(function () {
-        paintCanvas(bigCanvas);
-    }, 8000);
-}
-
-// A card or course block paints its picture again on hover or tap
-const paintables = document.querySelectorAll(".paintable");
-for (let i = 0; i < paintables.length; i++) {
-    paintables[i].addEventListener("mouseover", function (e) {
-        paintCanvas(e.currentTarget.querySelector(".canvas"));
-    });
-    paintables[i].addEventListener("click", function (e) {
-        paintCanvas(e.currentTarget.querySelector(".canvas"));
-    });
-}
-
-// The headline word changes every 2 seconds (index % length loops the list)
-const rotatingWord = document.getElementById("rotating-word");
-const words = ["paint", "draw", "sketch", "create"];
-let wordIndex = 0;
-if (rotatingWord !== null) {
-    setInterval(function () {
-        wordIndex++;
-        rotatingWord.textContent = words[wordIndex % words.length];
-    }, 2000);
-}
-
-// Mobile menu button opens and closes the menu
+// Mobile navigation menu
 const menuButton = document.getElementById("menu-button");
 const menu = document.getElementById("menu");
-menuButton.addEventListener("click", function () {
-    menu.classList.toggle("open");
-});
+if (menuButton !== null && menu !== null) {
+    menuButton.addEventListener("click", function () {
+        menu.classList.toggle("open");
+    });
+}
 
-// Contact form: show a thank you note when the form is sent
-const contactForm = document.querySelector(".contact-form");
-if (contactForm !== null) {
-    contactForm.addEventListener("submit", function () {
-        document.getElementById("form-note").textContent = "Thank you! Your email app will open so you can send your enquiry.";
+// Course cards open a larger landscape-style course presentation
+const courseButtons = document.querySelectorAll(".course-select");
+const detailPanel = document.getElementById("course-detail");
+const detailImage = document.getElementById("detail-image");
+const detailCategory = document.getElementById("detail-category");
+const detailTitle = document.getElementById("detail-title");
+const detailDescription = document.getElementById("detail-description");
+const closeDetail = document.getElementById("close-detail");
+
+const courseDetails = {
+    colour: { image: "images/colour-theory.jpg", category: "FOUNDATION COURSE", title: "Colour Theory and Design", description: "Understand how colours work, how they interact, and how to use them with confidence in your own artistic designs." },
+    still: { image: "images/still-life.jpg", category: "CHARCOAL AND PASTEL", title: "Still Life Drawing", description: "Learn form, light and shadow from everyday objects. Explore composition, observation and the character of different materials." },
+    figure: { image: "images/figure-drawing.jpg", category: "CHARCOAL, PEN AND INK", title: "Figure Drawing", description: "Study the human figure through gesture, proportion and expressive line, using charcoal, pen and ink." },
+    landscape: { image: "images/landscape-painting.jpg", category: "OIL PAINTING", title: "Landscape Painting", description: "Explore skies, hills, light, depth, atmosphere and colour through landscape painting in oil." },
+    portrait: { image: "images/portrait-painting.jpg", category: "OIL PAINTING", title: "Portrait Painting", description: "Explore portraiture through observation, form, tone and expression." },
+    abstract: { image: "images/abstract-art.jpg", category: "CREATIVE PRACTICE", title: "Abstract and Interpretation", description: "Move beyond realism and express ideas, feeling and energy through shape, colour and composition." }
+};
+
+for (let i = 0; i < courseButtons.length; i++) {
+    courseButtons[i].addEventListener("click", function () {
+        const courseKey = courseButtons[i].getAttribute("data-course");
+        const selectedCourse = courseDetails[courseKey];
+        detailImage.src = selectedCourse.image;
+        detailImage.alt = selectedCourse.title + " illustration";
+        detailCategory.textContent = selectedCourse.category;
+        detailTitle.textContent = selectedCourse.title;
+        detailDescription.textContent = selectedCourse.description;
+        detailPanel.classList.add("visible");
+    });
+}
+
+if (closeDetail !== null) {
+    closeDetail.addEventListener("click", function () {
+        detailPanel.classList.remove("visible");
     });
 }
