@@ -1,7 +1,18 @@
-const menuButton = document.getElementById("menu-button");
-const siteNav = document.getElementById("site-nav");
-if (menuButton && siteNav) {
-    menuButton.addEventListener("click", function () {
-        siteNav.classList.toggle("open");
+const menuToggle = document.getElementById('menuToggle');
+const mainNav = document.getElementById('mainNav');
+
+menuToggle.addEventListener('click', function () {
+    const isOpen = mainNav.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', isOpen);
+    menuToggle.setAttribute('aria-label', isOpen ? 'Close navigation' : 'Open navigation');
+    menuToggle.textContent = isOpen ? '×' : '☰';
+});
+
+mainNav.querySelectorAll('a').forEach(function (link) {
+    link.addEventListener('click', function () {
+        mainNav.classList.remove('open');
+        menuToggle.setAttribute('aria-expanded', 'false');
+        menuToggle.setAttribute('aria-label', 'Open navigation');
+        menuToggle.textContent = '☰';
     });
-}
+});
