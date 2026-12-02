@@ -7,24 +7,81 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header class="site-header"><nav class="navbar page-width"><a class="logo-link" href="index.html"><img src="images/ifaaonline-logo.webp" alt="IFAAOnline original logo"></a><button class="menu-button" id="menu-button" type="button">Menu</button><ul class="nav-list" id="menu"><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a class="current" href="courses.html">Courses</a></li><li><a href="ai-art-tutor.html">AI Art Tutor</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="founders.html">Founders</a></li><li><a href="admissions.html">Admissions</a></li><li><a class="nav-cta" href="contact.html">Enquire Now →</a></li></ul></nav></header>
-    <main>
-        <section class="page-title page-width"><p class="eyebrow">EXPLORE OUR COURSES</p><h1>Choose your <em>medium.</em></h1><p>Explore different approaches to drawing, painting, colour and creative interpretation.</p></section>
-        <section class="section page-width course-grid course-grid-large">
-            <button class="course-card course-select" type="button" data-course="colour"><img src="images/colour-theory.jpg" alt="Colour theory illustration"><span class="course-category">FOUNDATION</span><h2>Colour Theory and Design</h2><p>How colours mix, contrast and harmonise.</p><span class="open-course">Explore course +</span></button>
-            <button class="course-card course-select" type="button" data-course="still"><img src="images/still-life.jpg" alt="Still life illustration"><span class="course-category">CHARCOAL AND PASTEL</span><h2>Still Life Drawing</h2><p>Learn form, light and shadow from everyday objects.</p><span class="open-course">Explore course +</span></button>
-            <button class="course-card course-select" type="button" data-course="figure"><img src="images/figure-drawing.jpg" alt="Figure drawing illustration"><span class="course-category">CHARCOAL, PEN AND INK</span><h2>Figure Drawing</h2><p>Study the human figure and expressive gesture.</p><span class="open-course">Explore course +</span></button>
-            <button class="course-card course-select" type="button" data-course="landscape"><img src="images/landscape-painting.jpg" alt="Landscape painting illustration"><span class="course-category">OIL</span><h2>Landscape Painting</h2><p>Paint skies, hills and light in oil.</p><span class="open-course">Explore course +</span></button>
-            <button class="course-card course-select" type="button" data-course="portrait"><img src="images/portrait-painting.jpg" alt="Portrait painting illustration"><span class="course-category">OIL</span><h2>Portrait Painting</h2><p>Explore portraiture, form and expression.</p><span class="open-course">Explore course +</span></button>
-            <button class="course-card course-select" type="button" data-course="abstract"><img src="images/abstract-art.jpg" alt="Abstract illustration"><span class="course-category">CREATIVE</span><h2>Abstract and Interpretation</h2><p>Move beyond realism through shape and colour.</p><span class="open-course">Explore course +</span></button>
-        </section>
-        <section class="course-detail page-width" id="course-detail" aria-live="polite">
-            <div class="detail-art"><img id="detail-image" src="images/colour-theory.jpg" alt="Selected course artwork"></div>
-            <div class="detail-copy"><p class="eyebrow" id="detail-category">FOUNDATION COURSE</p><h2 id="detail-title">Colour Theory and Design</h2><p id="detail-description">Understand how colours work, how they interact, and how to use them with confidence in your own artistic designs.</p><div class="detail-facts"><span>Online learning</span><span>Course details on enquiry</span></div><a class="button button-berry" href="contact.html">Enquire about this course →</a><button class="close-detail" id="close-detail" type="button">Close course details</button></div>
-        </section>
-        <section class="brush-banner mustard-banner"><div class="page-width banner-content"><p class="eyebrow">FIND YOUR NEXT STEP</p><h2>Make space for<br>your creativity.</h2><a class="button button-dark" href="admissions.html">Admissions information →</a></div></section>
-    </main>
-    <footer class="site-footer"><div class="page-width footer-inner"><img src="images/ifaaonline-logo.webp" alt="IFAAOnline logo"><p>Online fine arts education · Indore, Madhya Pradesh</p><div class="footer-links"><a href="about.html">About</a><a href="founders.html">Founders</a><a href="contact.html">Contact</a></div><p class="copyright">© IFAAOnline. Website development student project.</p></div></footer>
-    <script src="script.js"></script>
+
+<header class="site-header">
+  <a class="brand" href="index.html"><img class="brand-logo" src="images/ifaaonline-logo.webp" alt="IFAAOnline — International Fine Arts Academy"></a>
+  <button class="menu-button" id="menu-button" type="button">Menu</button>
+  <nav id="site-nav">
+    <a href="index.html">Home</a><a href="about.html">About</a><a href="courses.html">Courses</a>
+    <a href="ai-art-tutor.html">AI Art Tutor</a><a href="gallery.html">Gallery</a>
+    <a href="founders.html">Founders</a><a href="admissions.html">Admissions</a>
+    <a class="nav-cta" href="contact.html">Enquire now ↗</a>
+  </nav>
+</header>
+
+<main>
+
+<section class="page-intro"><p class="eyebrow">Study at IFAAOnline</p><h1>Find the programme<br>that <em>moves you.</em></h1><p>Explore university programmes in Painting and Applied Arts, alongside online learning opportunities.</p></section>
+<section class="section-wrap">
+  <div class="section-heading"><div><p class="eyebrow">Degree programmes</p><h2>University <em>programmes.</em></h2></div><p class="section-side-note">Six programmes · Renaissance University, Indore</p></div>
+  <div class="programme-grid"><a class="programme-card" href="mfa-painting.html">
+      <div class="programme-image"><img src="images/still-life-hero.webp" alt="Artwork representing MFA – Masters in Fine Art Painting"></div>
+      <div class="programme-card-copy"><p class="eyebrow">Renaissance University</p><h3>MFA – Masters in Fine Art Painting</h3><span class="text-link">Explore programme ↗</span></div>
+    </a><a class="programme-card" href="ma-painting.html">
+      <div class="programme-image"><img src="images/landscape.jpg" alt="Artwork representing MA – Masters of Art in Painting"></div>
+      <div class="programme-card-copy"><p class="eyebrow">Renaissance University</p><h3>MA – Masters of Art in Painting</h3><span class="text-link">Explore programme ↗</span></div>
+    </a><a class="programme-card" href="bfa-painting.html">
+      <div class="programme-image"><img src="images/colour-theory.jpg" alt="Artwork representing BFA – Bachelors in Fine Art Painting"></div>
+      <div class="programme-card-copy"><p class="eyebrow">Renaissance University</p><h3>BFA – Bachelors in Fine Art Painting</h3><span class="text-link">Explore programme ↗</span></div>
+    </a><a class="programme-card" href="mfa-applied-arts.html">
+      <div class="programme-image"><img src="images/abstract.jpg" alt="Artwork representing MFA – Masters of Fine Art in Applied Arts"></div>
+      <div class="programme-card-copy"><p class="eyebrow">Renaissance University</p><h3>MFA – Masters of Fine Art in Applied Arts</h3><span class="text-link">Explore programme ↗</span></div>
+    </a><a class="programme-card" href="ma-applied-arts.html">
+      <div class="programme-image"><img src="images/portrait.jpg" alt="Artwork representing MA – Masters in Applied Arts"></div>
+      <div class="programme-card-copy"><p class="eyebrow">Renaissance University</p><h3>MA – Masters in Applied Arts</h3><span class="text-link">Explore programme ↗</span></div>
+    </a><a class="programme-card" href="bfa-applied-arts.html">
+      <div class="programme-image"><img src="images/figure-drawing.jpg" alt="Artwork representing BFA – Bachelors in Fine Art Applied Arts"></div>
+      <div class="programme-card-copy"><p class="eyebrow">Renaissance University</p><h3>BFA – Bachelors in Fine Art Applied Arts</h3><span class="text-link">Explore programme ↗</span></div>
+    </a></div>
+</section>
+<section class="section-wrap online-section" id="online-courses">
+  <div class="section-heading"><div><p class="eyebrow">Learn at your pace</p><h2>Online learning.</h2></div></div>
+  <div class="online-list"><a href="contact.html">Flexible Learning <span>↗</span></a><a href="contact.html">IFAA Certificate <span>↗</span></a><a href="contact.html">IFAA Diploma <span>↗</span></a><a href="contact.html">IFAA Advanced Diploma <span>↗</span></a></div>
+</section>
+<section class="section-wrap video-section">
+  <div class="section-heading"><div><p class="eyebrow">Watch and explore</p><h2>Inside the <em>academy.</em></h2></div></div>
+  <div class="video-grid"><a class="video-card" href="https://www.youtube.com/watch?v=LUdgZItqxMA" target="_blank"><div class="video-thumb"><span>▶</span></div><h3>Introducing Tutor by IFAA</h3><p>Watch on YouTube ↗</p></a><a class="video-card" href="https://www.youtube.com/watch?v=u6pW1e-Gop0" target="_blank"><div class="video-thumb"><span>▶</span></div><h3>Glossary Day 1</h3><p>Watch on YouTube ↗</p></a><a class="video-card" href="https://www.youtube.com/watch?v=lyYnk5GX_lk" target="_blank"><div class="video-thumb"><span>▶</span></div><h3>Art Business Series</h3><p>Watch on YouTube ↗</p></a><a class="video-card" href="https://www.youtube.com/watch?v=DXTvfPN4Pa4" target="_blank"><div class="video-thumb"><span>▶</span></div><h3>Exploring the Artistic Journey</h3><p>Watch on YouTube ↗</p></a></div>
+</section>
+<section class="section-wrap discover-section">
+  <p class="eyebrow">Discover our courses</p><h2>Discover Our <em>Courses.</em></h2>
+  <ul class="editorial-list">
+    <li><strong>Master of Fine Arts (MFA):</strong> Delve into the realms of painting, sculpture, and artistic expression with our advanced degree program.</li>
+    <li><strong>Master of Arts (MA):</strong> Explore the rich history and contemporary practices of fine arts through our immersive curriculum.</li>
+    <li><strong>Bachelor of Fine Arts (BFA):</strong> Lay the foundation for a successful career in art with our undergraduate degree program.</li>
+    <li><strong>Certificate Courses:</strong> Choose from a variety of specialized courses designed to enhance your skills in specific areas of art.</li>
+  </ul>
+</section>
+<section class="why-section">
+  <div><p class="eyebrow">Why choose IFAA Online?</p><h2>Why Choose <em>IFAA Online?</em></h2></div>
+  <ul class="why-list">
+    <li><strong>Expert Guidance:</strong> Learn from industry-leading instructors with years of experience in the art world.</li>
+    <li><strong>Flexibility:</strong> Study at your own pace and on your own schedule, from anywhere in the world.</li>
+    <li><strong>Comprehensive Curriculum:</strong> Gain hands-on experience and theoretical knowledge in a wide range of artistic disciplines.</li>
+    <li><strong>Community Support:</strong> Connect with fellow artists, receive personalized feedback, and grow your network within our vibrant community.</li>
+  </ul>
+  <p>Join us at IFAA Online and embark on a journey of self-discovery, creativity, and artistic excellence. Enrol today and unleash your full artistic potential!</p>
+  <a class="button button-dark" href="contact.html">Ready to get started? Enquire now ↗</a>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-brand">IFAA<span>ONLINE</span></div>
+  <p>Online fine arts education · Indore, Madhya Pradesh</p>
+  <div class="footer-links"><a href="about.html">About</a><a href="courses.html">Courses</a><a href="founders.html">Founders</a><a href="contact.html">Contact</a></div>
+  <small>© IFAAOnline · International Fine Arts Academy</small>
+</footer>
+
+<script src="script.js"></script>
 </body>
 </html>
