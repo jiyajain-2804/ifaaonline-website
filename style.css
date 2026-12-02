@@ -186,3 +186,29 @@ button, input[type="submit"] { cursor: pointer; }
     .hero-art { margin: 12px 8px 8px; }
     .why-section { padding: 56px 24px; }
 }
+
+
+/* Homepage content requested for the IFAAOnline project */
+.home-degree-section { background: #fff9ed; }
+.home-degree-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.home-online-section { background: #e5f2ed; }
+.home-online-section .programme-card { background: #fffdf8; }
+.home-subjects-section { background: #fff0d2; border-top: 7px solid #f4bd43; }
+.subject-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.subject-grid .programme-image { height: 220px; }
+.home-discover-section { background: #f7dfe2; border-top: 7px solid #e34f78; }
+.why-home-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 22px; margin: 28px 0; }
+.why-home-grid article { background: #fffdf8; border: 2px solid #20202a; padding: 24px; box-shadow: 6px 6px 0 #f4bd43; }
+.why-home-grid article:nth-child(2) { box-shadow: 6px 6px 0 #2457c5; }
+.why-home-grid article:nth-child(3) { box-shadow: 6px 6px 0 #1d8c83; }
+.why-home-grid article:nth-child(4) { box-shadow: 6px 6px 0 #e34f78; }
+.why-home-grid h3 { font-size: 23px; }
+.home-join-copy { max-width: 850px; font-size: 18px; margin-top: 28px; }
+@media (max-width: 900px) {
+    .home-degree-grid, .subject-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .why-home-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 600px) {
+    .home-degree-grid, .subject-grid, .why-home-grid { grid-template-columns: 1fr; }
+    .subject-grid .programme-image { height: 250px; }
+}
